@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dropinblog/dropinblog",
+  "title": "DropInBlog",
+  "description": "Write, edit, schedule and publish blog posts, and manage authors, categories and SEO in DropInBlog.",
+  "websiteUrl": "https://dropinblog.com",
+  "repository": {
+    "url": "https://github.com/DropInBlog/dropinblog-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/DropInBlog/dropinblog-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.dropinblog.com/mcp"
+    }
+  ]
+}
