@@ -14,6 +14,10 @@ Click **Install MCP server** on [our GitHub MCP Registry page](https://github.co
 
 Open the [DropInBlog plugin in Claude's directory](https://claude.ai/directory/dropinblog), connect it, and sign in to DropInBlog when asked.
 
+### ChatGPT
+
+Open the [DropInBlog plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0dd6c7f7f88191a410a8a745c9dd88), connect it, and sign in to DropInBlog when asked.
+
 ### Perplexity
 
 Open the [DropInBlog plugin for Perplexity](https://www.perplexity.ai/plugins/connectors/dropinblog), connect it, and sign in to DropInBlog when asked.
