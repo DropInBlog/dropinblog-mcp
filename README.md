@@ -102,7 +102,7 @@ Skills are step-by-step instructions the server gives your agent. They say which
 
 ### Google Analytics
 
-Read-only reports from the Google Analytics property connected to the blog under **Integrations > Google** in DropInBlog.
+Read-only reports from the Google Analytics property connected to the blog under **Connections > Google** in DropInBlog.
 
 | Tool | What it does |
 | --- | --- |
@@ -118,7 +118,7 @@ Read-only reports from the Google Analytics property connected to the blog under
 
 ### Google Search Console
 
-Read-only data from the Search Console site connected to the blog under **Integrations > Google** in DropInBlog.
+Read-only data from the Search Console site connected to the blog under **Connections > Google** in DropInBlog.
 
 | Tool | What it does |
 | --- | --- |
